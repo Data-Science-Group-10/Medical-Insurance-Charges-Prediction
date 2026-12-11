@@ -246,7 +246,3 @@ We also acknowledge the original contributors of the Medical Insurance Cost data
 **Group:** 10
 
 **Programme:** Techcrush Data Science Bootcamp, Cohort 9
-
-
-## Reports
-- [Stage 1 - Data Cleaning Summary](Group%2010%20-%20Data%20Cleaning%20Summary%20Healthcare%20Insurance%20Charges.pdf)
